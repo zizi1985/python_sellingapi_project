@@ -1,0 +1,27 @@
+# 📚 Course Selling API
+
+A simple RESTful API for managing **Instructors**, **Students**, **Courses**, and **Enrollments**, built with **FastAPI** and **MongoDB**.
+
+---
+
+## ⚙️ Tech Stack
+
+- **Python 3.10+**
+- **FastAPI** — modern async web framework for APIs
+- **Motor** — async MongoDB driver
+- **Uvicorn** — ASGI server
+- **MongoDB** — NoSQL document database
+
+---
+
+## 📁 Run Project
+uvicorn main:app --reload
+
+
+
+swagger UI:
+http://localhost:8000/docs
+
+## Mongodb scripts
+located in mongodbscripts.md
+

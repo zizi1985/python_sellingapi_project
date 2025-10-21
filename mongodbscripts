@@ -1,0 +1,39 @@
+## json data for import in mongodb
+instructors.json:
+[
+  { "_id": { "$oid": "6716f0010000000000000001" }, "name": "Alice Johnson", "bio": "Expert in Data Science and AI", "email": "alice@academy.com" },
+  { "_id": { "$oid": "6716f0010000000000000002" }, "name": "Bob Smith", "bio": "Full-stack developer and mentor", "email": "bob@academy.com" },
+  { "_id": { "$oid": "6716f0010000000000000003" }, "name": "Clara Davis", "bio": "Cybersecurity specialist", "email": "clara@academy.com" }
+]
+
+-----------------------------------------------------------------------------
+
+courses.json:
+[
+  { "_id": { "$oid": "6716f0020000000000000001" }, "title": "Intro to Python", "description": "Learn Python programming from scratch", "instructor_id": { "$oid": "6716f0010000000000000002" } },
+  { "_id": { "$oid": "6716f0020000000000000002" }, "title": "Advanced JavaScript", "description": "Deep dive into modern JavaScript", "instructor_id": { "$oid": "6716f0010000000000000002" } },
+  { "_id": { "$oid": "6716f0020000000000000003" }, "title": "Data Science Basics", "description": "Fundamentals of data analysis and visualization", "instructor_id": { "$oid": "6716f0010000000000000001" } },
+  { "_id": { "$oid": "6716f0020000000000000004" }, "title": "Network Security 101", "description": "Introduction to cybersecurity principles", "instructor_id": { "$oid": "6716f0010000000000000003" } }
+]
+
+-----------------------------------------------------------------------------
+students.json:
+[
+  { "_id": { "$oid": "6716f0030000000000000001" }, "name": "Daniel Green", "email": "daniel@student.com" },
+  { "_id": { "$oid": "6716f0030000000000000002" }, "name": "Emma Brown", "email": "emma@student.com" },
+  { "_id": { "$oid": "6716f0030000000000000003" }, "name": "Frank Lee", "email": "frank@student.com" }
+]
+
+-----------------------------------------------------------------------------
+enrollments.json:
+[
+  { "_id": { "$oid": "6716f0040000000000000001" }, "student_id": { "$oid": "6716f0030000000000000001" }, "course_id": { "$oid": "6716f0020000000000000001" }, "enrolled_at": "2025-10-21T10:00:00Z" },
+  { "_id": { "$oid": "6716f0040000000000000002" }, "student_id": { "$oid": "6716f0030000000000000002" }, "course_id": { "$oid": "6716f0020000000000000002" }, "enrolled_at": "2025-10-21T10:10:00Z" },
+  { "_id": { "$oid": "6716f0040000000000000003" }, "student_id": { "$oid": "6716f0030000000000000003" }, "course_id": { "$oid": "6716f0020000000000000003" }, "enrolled_at": "2025-10-21T10:20:00Z" },
+  { "_id": { "$oid": "6716f0040000000000000004" }, "student_id": { "$oid": "6716f0030000000000000001" }, "course_id": { "$oid": "6716f0020000000000000004" }, "enrolled_at": "2025-10-21T10:30:00Z" }
+]
+-----------------------------------------------------------------------------
+
+
+
+################ Mongodb scripts ####################
